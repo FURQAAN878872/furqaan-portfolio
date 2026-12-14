@@ -87,21 +87,25 @@ export const workData = [
         title: 'Forkify',
         description: 'Recipe App',
         bgImage: work_1.src,
+        link: 'https://forkify-furqaan.netlify.app'
     },
     {
         title: 'Mapty',
         description: 'Track Workout',
         bgImage: work_2.src,
+        link: 'https://furqaan878872.github.io/mapty-workout-tracker/',
     },
     {
         title: 'TaskFlow',
         description: ' Smart Manager',
         bgImage: work_3.src,
+        link: 'https://taskflow-smarttaskmanager.netlify.app/',
     },
     {
         title: 'Restaurant',
         description: 'Responsive',
         bgImage: work_4.src,
+        link: 'https://restaurant-website-zeta-sepia.vercel.app/',
     },
 ];
 
